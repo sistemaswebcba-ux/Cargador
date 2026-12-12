@@ -46,3 +46,6 @@ D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\Proye
 D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmProcesarFixture.resources
 D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmAbmCopa.resources
 D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmPartidoCopa.resources
+D:\PROGRAMACION 3\CARGADOR\Cargador\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.exe.config
+D:\PROGRAMACION 3\CARGADOR\Cargador\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.exe
+D:\PROGRAMACION 3\CARGADOR\Cargador\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.pdb
