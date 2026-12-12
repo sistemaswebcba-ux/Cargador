@@ -1,0 +1,48 @@
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.exe.config
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.exe
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.pdb
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\bin\Debug\TablaDLL.dll
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\bin\Debug\TablaDLL.pdb
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\bin\Debug\TablaDLL.xml
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.csprojResolveAssemblyReference.cache
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmAbmBarrio.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.fRMaBMeQUIPO.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmBase.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmBuscadorGenerico.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmCrearTorneo.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmFixture.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmInicio.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmMenu.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmPartido.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmTabla.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.Principal.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.Properties.Resources.resources
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.csproj.GenerateResource.Cache
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.exe
+D:\PROGRAMACION\FT2023GUT\FT WINDOWS\ftw\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.pdb
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.exe.config
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.exe
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\ProyectoBase.pdb
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\TablaDLL.dll
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\TablaDLL.pdb
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\bin\Debug\TablaDLL.xml
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmAbmBarrio.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.fRMaBMeQUIPO.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmBase.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmBuscadorGenerico.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmCrearTorneo.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmFixture.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmInicio.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmMenu.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmPartido.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmTabla.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.Principal.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.Properties.Resources.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.csproj.GenerateResource.cache
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.exe
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.pdb
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmLogin.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.csprojResolveAssemblyReference.cache
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmProcesarFixture.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmAbmCopa.resources
+D:\PROGRAMACION 2\Cargarodr Web Resultados\CargadorResultados\ProyectoBase\ProyectoBase\obj\x86\Debug\ProyectoBase.FrmPartidoCopa.resources
